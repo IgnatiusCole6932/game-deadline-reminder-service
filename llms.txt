@@ -1,0 +1,19 @@
+# game-deadline-reminder-service
+
+> Schedule policy-driven reminders for player assets, live events, and moderation queues.
+
+## What this repository proves
+
+User outcome: A typed deadline policy service that turns game workload urgency into observable cron schedules.
+Use case: game-deadline-reminders
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `InfraiClient`
+
+Infrai capabilities used: cron.create
+Runnable entry points: see README.md
+Verification sources: `tests/test_deadline_policy.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
