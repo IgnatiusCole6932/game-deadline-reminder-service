@@ -67,3 +67,8 @@ That's the minimal version. Before running this for real: The details below appl
 **Game Deadline Reminder Service: Scheduled / background work**
 - **Game Deadline Reminder Service:** Server-side jobs keep running and **consuming credit** — monitor `GET /v1/account/usage` and set an auto-recharge threshold.
 - **Game Deadline Reminder Service:** Make handlers idempotent and use the queue's ack/retry so a redelivery doesn't double-process.
+
+## FAQ
+
+**Do I need anything besides `INFRAI_API_KEY`?**  
+No — `python3` and the key. `deadline_scheduler.py` wraps `cron.create` in an ordinary HTTPS request, so there is no SDK to install or keep in sync. For a game deadline reminders example that is the entire dependency story.
